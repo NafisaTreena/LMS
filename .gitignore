@@ -1,0 +1,22 @@
+# Compiled C/C++ artifacts
+*.exe
+*.o
+*.obj
+*.out
+*.dll
+*.so
+*.dylib
+
+# Debug and build directories
+build/
+bin/
+Debug/
+Release/
+*.dSYM/
+
+# IDE / editor files
+.vscode/
+.idea/
+*.cbp
+*.layout
+*.depend
